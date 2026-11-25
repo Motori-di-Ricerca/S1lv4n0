@@ -1,7 +1,8 @@
 // JavaScript source code
 // Dati demo
 const games = [
-{ title: "Scarabeo", img: "img/scarabeo.jpg", desc: "Componi parole di senso compiuto", link: "http://scarabeoitaliano.github.io/Scrabble/" },
+    {
+        title: "Lexico", img: "img/scarabeo.jpg", desc: "Componi parole di senso compiuto", link: "https://zogheti.github.io/Lexico/" },
 { title: "Tiny Golf", img: "img/golf.jpg", desc: "Riuscirai a diventare il golfer più bravo di tutti?", link: "http://tinygolf.github.io/TinyGolfClub" },
 { title: "Wordle", img: "img/wordle.jpg", desc: "Indovina la parola", link: "https://wordleitaliano.github.io/WordleGame/" },
 { title: "Color Match", img: "img/colormatch.jpg", desc: "Riordina i colori in scala cromatica", link: "https://shufflecolormatch.github.io/ColorMatch/" },

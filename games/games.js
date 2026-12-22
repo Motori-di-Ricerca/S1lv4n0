@@ -1,8 +1,7 @@
 // JavaScript source code
 // Dati demo
 const games = [
-    {
-        title: "Lexico", img: "img/scarabeo.jpg", desc: "Componi parole di senso compiuto", link: "https://zogheti.github.io/Lexico/" },
+{ title: "Lexico", img: "img/scarabeo.jpg", desc: "Componi parole di senso compiuto", link: "https://zogheti.github.io/Lexico/" },
 { title: "Tiny Golf", img: "img/golf.jpg", desc: "Riuscirai a diventare il golfer più bravo di tutti?", link: "http://tinygolf.github.io/TinyGolfClub" },
 { title: "Wordle", img: "img/wordle.jpg", desc: "Indovina la parola", link: "https://wordleitaliano.github.io/WordleGame/" },
 { title: "Color Match", img: "img/colormatch.jpg", desc: "Riordina i colori in scala cromatica", link: "https://shufflecolormatch.github.io/ColorMatch/" },
@@ -11,6 +10,7 @@ const games = [
 { title: "Acque Contese", img: "img/batt.gif", desc: "Spara e affonda le navi nemiche", link: "https://zogheti.github.io/acque-contese/" },
 { title: "Mind Breaker", img: "img/mastermind.jpg", desc: "Trova il codice cifrato", link: "https://zogheti.github.io/mind-breaker/" },
 { title: "Bianco o Nero", img: "img/bianconero.jpg", desc: "Posizione le pedine tutte bianche o tutte nere", link: "https://zogheti.github.io/bianco-o-nero/" },
+{ title: "Tombola", img: "img/tombola.jpg", desc: "La fortuna è nel sacchetto", link: "https://zogheti.github.io/Tombola/" },
 ];
 
 

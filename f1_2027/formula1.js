@@ -176,7 +176,7 @@ window.addEventListener("DOMContentLoaded", function () {
             logo: "img/portogallo.jpg",
             gp: "GP Portogallo",
             data: "18 -20 giugno 2027",
-            luogo: "Autodromo Internacional do Algarve",
+            luogo: "Portimao",
         }
     ];
 

@@ -21,7 +21,7 @@ const apps = [
 { title: "Formula 1", img: "img/f1.jpg", desc: "Punteggi e classifiche", link: "https://database-formula-1.github.io/F1/" },
 { title: "Orienteering", img: "img/orienteering.jpg", desc: "Classifica Orienteering PuntoK", link: "https://orienteeringpuntok.github.io/ClassificaPuntoK/" },
 { title: "Primogens counter", img: "img/genshin.jpg", desc: "Calcola il tuo destino", link: "https://primogenscounter.github.io/Counter/" },
-    
+{ title: "Lettore QR Code", img: "img/qr.jpg", desc: "Lettore di codici QR - Crea il tuo biglietto da visita", link: "https://strafanici.github.io/Lettore-QR/" },
 ];
 
 
